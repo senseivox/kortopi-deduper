@@ -1,6 +1,10 @@
 # Last-Line Deduper: backward byte walk, exact short keys, byte-verified long lines
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133)
+[![make.fun · u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133](https://make.fun/badge/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133)
+[![rank](https://make.fun/badge/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133/senseivox/kortopi-deduper/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133)
+[![reward](https://make.fun/badge/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133/senseivox/kortopi-deduper/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133)
+
+Bounty: [u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133](https://make.fun/bounty/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133)
 
 Entry for the [make.fun bounty "Last-Line Deduper: fastest Node 22 dedup"](https://make.fun/bounty/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133).
 
@@ -28,5 +32,21 @@ How it works:
   lines that agree at both ends are still told apart.
 - Table capacity is sized from the input length up front, so there is no
   rehashing, and the load factor stays low.
+
+## How to run
+
+Requires Node.js 22 or later; no dependencies to install.
+
+```sh
+cp your-file.in /input/
+node main.ts
+cat /output/your-file.out
+```
+
+It takes no command-line arguments and reads no standard input. It
+reads the only file in `/input` and writes the answer to `/output`
+with the `.in` suffix replaced by `.out`, exactly as the grader runs
+it: `node /bot/main.ts` with one test mounted at `/input` and an empty
+`/output`.
 
 License: MIT (see `LICENSE`).
